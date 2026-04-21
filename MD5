@@ -1,0 +1,14 @@
+26301c3df904e492c73e10c7bd06b019 *DESCRIPTION
+bc952d3ed9904abe3d6830b6195fd5fe *NAMESPACE
+dfefcb3b172244da28aaaadac4126c60 *R/combine_srpi.R
+380e4c3d2f7a3c1276db64525086b234 *R/data.R
+5f6d4b973be2ba5efabc28fe49514f2d *R/plot_srpi.R
+417f3b4d60869ae20b29334c27f40a24 *R/srpi.R
+3473940299ef140bad0a93376a512177 *data/cal_example.rda
+55b87d06d689d18c7b6dd6b2f77ffe66 *data/val_example.rda
+c168c000e7730e65d752dd9023cf5280 *inst/WORDLIST
+59dfaab504835583747e0fda2761a81a *man/cal_example.Rd
+4962596af85b8d22cc6242072a0a4cf8 *man/combine_srpi.Rd
+6435259dc63670d3a27fdd8e6804b8b7 *man/plot_srpi.Rd
+e4a6aba62b0a4d997ef33cccdfeb17af *man/srpi.Rd
+97d3ddfd15b5c6979acc526511f8e3b9 *man/val_example.Rd
